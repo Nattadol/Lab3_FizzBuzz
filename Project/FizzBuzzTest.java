@@ -6,7 +6,7 @@ public class FizzBuzzTest {
     void oneReturnsOne() {
         assertEquals("1", new FizzBuzz().convert(1));
     }
-    
+
     @Test
     void multiplesOfThreeReturnFizz() {
         assertEquals("Fizz", new FizzBuzz().convert(3));
@@ -19,5 +19,12 @@ public class FizzBuzzTest {
         assertEquals("Buzz", new FizzBuzz().convert(5));
         assertEquals("Buzz", new FizzBuzz().convert(10));
         assertEquals("Buzz", new FizzBuzz().convert(100));
+    }
+
+        @Test
+    void multiplesOfFifteenReturnFizzBuzz() {
+        assertEquals("FizzBuzz", new FizzBuzz().convert(15));
+        assertEquals("FizzBuzz", new FizzBuzz().convert(30));
+        assertEquals("FizzBuzz", new FizzBuzz().convert(90));
     }
 }
