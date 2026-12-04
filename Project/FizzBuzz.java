@@ -18,7 +18,21 @@ public class FizzBuzz {
         return number % divisor == 0;
     }
 
-        public String[] generate() {
-        return new String[0];
-    }   
+    public String[] generate() {
+        String[] result = new String[100];
+
+        for (int index = 0; index < result.length; index++) {
+            result[index] = convert(index + 1);
+        }
+
+        return result;
+    }
+
+    public static void main(String[] args) {
+        FizzBuzz fizzBuzz = new FizzBuzz();
+
+        for (String value : fizzBuzz.generate()) {
+            System.out.println(value);
+        }
+    } 
 }
