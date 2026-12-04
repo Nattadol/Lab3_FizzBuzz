@@ -27,4 +27,18 @@ public class FizzBuzzTest {
         assertEquals("FizzBuzz", new FizzBuzz().convert(30));
         assertEquals("FizzBuzz", new FizzBuzz().convert(90));
     }
+
+        @Test
+    void generatesOneToHundred() {
+        String[] result = new FizzBuzz().generate();
+        assertEquals(100, result.length);
+        assertEquals("1", result[0]);
+        assertEquals("2", result[1]);
+        assertEquals("Fizz", result[2]);
+        assertEquals("Buzz", result[4]);
+        assertEquals("FizzBuzz", result[14]);
+        assertEquals("98", result[97]);
+        assertEquals("Fizz", result[98]);
+        assertEquals("Buzz", result[99]);
+    }
 }
