@@ -1,6 +1,6 @@
 public class FizzBuzz {
     public String convert(int number) {
-        if (number % 15 == 0){
+        if (isMultipleOf(number, 15)){
             return "FizzBuzz";
         }
 
