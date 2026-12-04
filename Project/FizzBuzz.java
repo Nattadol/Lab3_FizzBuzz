@@ -18,4 +18,7 @@ public class FizzBuzz {
         return number % divisor == 0;
     }
 
+        public String[] generate() {
+        return new String[0];
+    }   
 }
