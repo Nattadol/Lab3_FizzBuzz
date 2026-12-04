@@ -18,15 +18,17 @@ public class FizzBuzz {
         return number % divisor == 0;
     }
 
+    private static final int MAX_NUMBER = 100;
+
     public String[] generate() {
-        String[] result = new String[100];
+    String[] result = new String[MAX_NUMBER];
 
-        for (int index = 0; index < result.length; index++) {
-            result[index] = convert(index + 1);
-        }
-
-        return result;
+    for (int index = 0; index < result.length; index++) {
+        result[index] = convert(index + 1);
     }
+
+    return result;
+}
 
     public static void main(String[] args) {
         FizzBuzz fizzBuzz = new FizzBuzz();
@@ -34,5 +36,5 @@ public class FizzBuzz {
         for (String value : fizzBuzz.generate()) {
             System.out.println(value);
         }
-    } 
+    }
 }
